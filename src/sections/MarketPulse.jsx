@@ -23,7 +23,6 @@ const Section = {
 |Added RoBERTa-based sentiment analysis of social media and news feeds to refine price forecasts and buy/sell recommendations.
 |Wrote comprehensive unit, integration, and end-to-end tests, (Jest/pytest, Cypress) with >80% coverage, run through GitHub Actions on every PR.
 |Set up secure authentication using Supabase JWTs and Google OAuth, to communicate/authenticate with Flask backend and Supabase instance.
-|Added RoBERTa-based sentiment analysis of social media and news feeds to refine price forecasts and buy/sell recommendations.
 |Configured Docker Compose stack for dev and prod environments, building separate client/server images and proxying API requests with Nginx.
 `,
     description: `MarketPulse is a data-driven AI investment assistant that turns raw market feeds 
