@@ -20,6 +20,7 @@ const Section = {
 |Collaborated to document key architecture, data flow, security decisions, and software requirement specification(s), preparing project for future teams and future iterations.
 |Added an LLM service with LangChain, llama-cpp, and self-hosted DeepSeek, that summarizes market insights on-demand into concise "buy or sell" notes for the users.
 |Created automated data ingestion jobs in Flask to pull stock prices (Yahoo Finance), social media (Reddit), and news sources (DuckDuckGo search); stored results in PostgreSQL database via SQLAlchemy.
+|Implemented deep learning (Attention-LSTM, CNN-LSTM, Transformer), gradient-boosted (XGBoost), and statistical (SARIMA/ARIMA) models for stock price forecasting.
 |Added RoBERTa-based sentiment analysis of social media and news feeds to refine price forecasts and buy/sell recommendations.
 |Wrote comprehensive unit, integration, and end-to-end tests, (Jest/pytest, Cypress) with >80% coverage, run through GitHub Actions on every PR.
 |Set up secure authentication using Supabase JWTs and Google OAuth, to communicate/authenticate with Flask backend and Supabase instance.
